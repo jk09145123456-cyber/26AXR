@@ -5,9 +5,9 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Model](https://img.shields.io/badge/LLM-gpt--5--nano-412991)
-![Competition](https://img.shields.io/badge/2026%20AI%20Bootcamp%20Competition-Elice%20Track-6D28D9)
+![Competition](https://img.shields.io/badge/Elice%20AI%20Competition-2026-6D28D9)
 
-2026 AI 부트캠프 통합 경진대회(엘리스 특화 주제)에 **팀 elicense**로 참가해 만든 서버입니다.
+2026 엘리스 AI 경진대회에 **팀 elicense**로 참가해 만든 서버입니다.
 중학생 대상 온라인 강의(파이썬 기초 · AI 프롬프트 활용 · 금융 리터러시)를 위한 **튜터 API(`/tutor`)**와
 **가드레일 API(`/guard`)**를 하나의 FastAPI 서버로 제공합니다.
 
